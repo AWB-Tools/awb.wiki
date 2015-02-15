@@ -56,6 +56,7 @@ h2. Projects using awb
 
 * [[Asim|asimcore:home]]
 * [[HAsim|https://github.com/HAsim-Modeling]]
+* [[LEAP|https://github.com/LEAP-FPGA]]
 
 h2. Additional Documentation
 
