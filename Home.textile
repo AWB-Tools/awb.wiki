@@ -6,7 +6,7 @@ AWB is tool for facilitating the modular plug-n-play style construction of softw
 h2. Installation instructions for AWB
 
 * General _system-level_ installation of AWB
-** Installation using [[AWB Repository Ubuntu|apt on ubuntu]]
+** Installation using [[apt on Ubuntu|AWB Repository Ubuntu]]
 ** Installation from [[AWB installation|source]]
 
 * The one time _user-level_ [[AWB setup]] instructions
