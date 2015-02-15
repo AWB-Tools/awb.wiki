@@ -75,10 +75,7 @@ apt-get install leap-multifpga
 </pre>
 
 h3. Install Bluespec
-
-<pre>
 Bluespec compiler can be downloaded and installed from Bluespec "website":http://wiki.bluespec.com/Home/Installing-Bluespec. 
 The latest version of the Bluespec compiler - 2014.07.A - is required with LEAP
-</pre>
 
 The next step is the user's [[AWB setup]]
