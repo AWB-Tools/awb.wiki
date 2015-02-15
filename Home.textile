@@ -46,7 +46,7 @@ h2. Tools
 
 h2. Configuration file formats
 
-* Workspace configuration: [[awb.config |awb config]]
+* Workspace configuration: [[awb.config |awbconfig]]
 * Model descrption: [[.apm file|apm_file]]
 * Module description: [[.awb file|awb file]]
 * Benchmark description: [[.cfg file|cfg file]]
