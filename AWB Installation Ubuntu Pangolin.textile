@@ -1,0 +1,58 @@
+h1. AWB Installation Ubuntu Pangolin (and earlier)
+
+h2. Build requirements for awb/asimcore
+
+Beyond the normal build tools the following packages need to be installed:
+
+<pre>
+% sudo apt-get install subversion cvs
+% sudo apt-get install libpopt-dev libqt3-mt-dev
+% sudo apt-get install libqt-perl libterm-readline-gnu-perl libio-pty-perl
+% sudo apt-get install scons
+</pre>
+
+The HEAD of awb and asimcore repositories are test releases for Precise Pangolin.
+Install these additional packages on Precise Pangolin release of Ubuntu:
+
+<pre>
+% sudo apt-get install zlib1g-dev 
+% sudo apt-get install libqt4-dev perlqt-dev
+</pre>
+
+
+We also need the perl enum module which is obtained from CPAN
+
+<pre>
+% sudo perl -MCPAN -e shell
+    'no'
+    'install enum'
+</pre>
+
+
+h2. Build requirements for LEAP/FPGA-based designs
+
+The following is needed for LEAP builds:
+
+<pre>
+% sudo apt-get install python-pygraph
+</pre>
+
+Install Bluespec
+
+<pre>
+INSTRUCTIONS TBD
+</pre>
+
+Optionally you might find the following packages useful for debugging:
+
+<pre>
+apt-get install verilog gtkwave
+</pre>
+
+h2. Packages required for m5 (used by HAsim Alpha simulations)
+
+<pre>
+# apt-get install swig flex bison
+</pre>
+
+Continue with the [[awb_installation|system-wide installation]].

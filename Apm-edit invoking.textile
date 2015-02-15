@@ -1,0 +1,11 @@
+h1. Invoking apm-edit
+
+Apm-edit operates on [[.apm file]]s and can be invoked from the command line:
+
+<pre>
+  %apm-edit src/hasim/config/pm/hasim/demos/switch_to_led/echo4x4_exe.apm
+</pre>
+
+or from inside [[awb]] by right clicking on a model and clicking 'edit' on the context menu or double clicking on the model name:
+
+!apm-edit-invoking-1-awb.png!

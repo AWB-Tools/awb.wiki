@@ -1,0 +1,99 @@
+h1. AWB example GUI
+
+In this example, we will use the [[awb]] GUI to build and run a single model in Bluesim simulation mode. After you are successful at running in simulation, you can do the appropriate [[FPGA_hardware setup|hardware setup]] and redo these instructions for a model that runs directly on an FPGA.
+ 
+h2. Getting ready to build and run a model
+
+To build a model you should be in an AWB [[Glossary#workspace|workspace]], e.g., in the directory with an [[awb.config]] file. The appropriate packages must be available in the workspace, such as was demonstrated in the [[AWB example setup command line|command line]] and [[AWB example setup GUI|GUI-based]] examples. In our example you cd to the workspace as follows:
+
+<pre>
+% cd ~/workspaces/demo
+</pre>
+
+h2. Building and running a model using the GUI
+
+
+There are 4 steps to building and running a model and [[awb]] can be used to perform them, so we start it.
+
+<pre>
+% awb
+</pre>
+
+h3. Model tab
+
+The first step is [[glossary#Configure|configuring]] a model, which takes an [[.apm file]] and generates a [[glossary#Workspace| build tree]].
+
+!awb-build-1-model.png!
+
+<pre>
+Select the directory Models-->leap-->demos-->hello in the left pane
+Select the .apm file hello_hybrid_exe in the right pane
+Click 'Configure'
+</pre>
+
+!awb-build-2-model-log.png!
+
+<pre>
+Click 'OK' to the 'log' window.
+
+Click 'Next' on awb model tab
+</pre>
+
+h3. Build tab
+
+The second step in building the model, which is actually just invoking make in the [[Glossary#Workspace|build tree]].
+
+!awb-build-3-build.png!
+
+<pre>
+Click 'Build'
+Click 'OK' to the 'log' window.
+
+Click 'Next'
+</pre>
+
+h3. Benchmarks tab
+
+The third step is called _setup_ and takes a benchmark [[.cfg file]]. This step collects the executable and files need for the run into a [[Glossary#Workspace|benchmark directory]]
+
+!awb-build-4-benchmark.png!
+
+<pre>
+Select the directory Benchmarks->leap->demos.cfx->benchmarks in the left pane
+Select benchmark configuration null.cfg in the right pane
+Click 'Setup'
+Click 'OK' to the 'log' window.
+
+Click 'Next'
+</pre>
+
+h3. Parameters tab
+
+This step isn't used...
+
+!awb-build-5-parameters.png!
+
+<pre>
+Click 'Next'
+</pre>
+
+h3. Run tab
+
+In the final step, we run the program, which just involves invoking ./run in the benchmark directory.
+
+!awb-build-6-run.png!
+
+<pre>
+Click 'Run'
+</pre>
+
+!awb-build-7-run-log.png!
+
+<pre>
+Click 'OK' to the 'log' window.
+</pre>
+
+
+Check out how to build and run the example using the [[AWB example command line|command line]].
+
+Or you might want to browse the source code for the example from the [[AWB example browse command line|command line]] or [[AWB example browse GUI|GUI]].

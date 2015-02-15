@@ -1,0 +1,3 @@
+h1. Release 11.04
+
+Release 11.04 constitutes the first attempt at a stable release with a systematic mechanism for supporting multiple installed versions of a package at the same time.

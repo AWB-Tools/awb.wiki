@@ -1,0 +1,84 @@
+h1. AWB Installation from the Ubuntu APT Archive
+
+Following are the instructions for installing Awb and friends from the Asim/AWB apt repository. 
+
+As of today (Aug 19, 2014) 64-builds of the current release are available only for Precise.
+Older releases of the software are available for Lucid and Natty.
+
+h2. Add the repository
+
+Add the file /etc/apt/sources.list.d/asim.list with the following content:
+
+<pre>
+## Asim/AWB Repository
+
+deb http://asim.csail.mit.edu/apt/releases/ubuntu precise main
+deb-src http://asim.csail.mit.edu/apt/releases/ubuntu precise main
+
+</pre>
+
+Substitute _/testing/_ for _/releases/_ in the above lines to use the testing versions of the packages.
+
+
+h2. Update your repository information
+
+<pre>
+apt-get update
+</pre>
+
+h2. Verify downloads from the repository
+
+To verify the downloads from the repository do one of the following:
+
+<pre>
+apt-get install asim-archive-keyring
+</pre>
+
+or
+
+<pre>
+gpg --keyserver hkp://subkeys.pgp.net --recv-keys DA3A44B7
+gpg --export DA3A44B7 | apt-key add -
+</pre>
+
+or
+
+<pre>
+wget -O - http://asim.csail.mit.edu/apt/keys/asim-archive.key | apt-key add -
+</pre>
+
+
+h2. Install Awb
+
+If you want to use asim, leap or another awb-based project you can just install that project's package, and awb will be installed automatically. But if you only want awb, then install awb from the apt archive with the following:
+
+<pre>
+apt-get install awb
+</pre>
+
+
+To use asim, you will want the asim libraries, which are installed with:
+
+<pre>
+apt-get install asim-core-dev
+</pre>
+
+
+h2. Install LEAP
+
+To use leap, which automatically gets awb and the asim libraries, you can type the following:
+
+<pre>
+apt-get install leap
+apt-get install leap-platforms
+apt-get install leap-multifpga
+</pre>
+
+h3. Install Bluespec
+
+<pre>
+Bluespec compiler can be downloaded and installed from Bluespec "website":http://wiki.bluespec.com/Home/Installing-Bluespec. 
+The latest version of the Bluespec compiler - 2014.07.A - is required with LEAP
+</pre>
+
+The next step is the user's [[AWB setup]]

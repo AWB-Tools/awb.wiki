@@ -1,0 +1,26 @@
+h1. Pack file
+
+Pack files describe the location of AWB repositories so that the tools can manage them.  For user managed repositories, .pack files must be created and distributed.  
+
+Format is:
+
+<pre>
+###### Leap platforms trunk
+
+[platforms]
+Description=FPGA Platforms
+Method=svn
+Access=https://asim.csail.mit.edu/svn/hasim-platforms
+Module=undefined
+Tag=HEAD
+Target=platforms
+Changes=changes
+BrowseURL=https://asim.csail.mit.edu/websvn/listing.php?repname=HASIM-PLATFORMS
+
+[platforms/HEAD]
+Description=FPGA Platforms
+Access=https://asim.csail.mit.edu/svn/hasim-platforms
+Tag=HEAD
+</pre>
+
+AWB will search both the $HOME/.asim/repositories.d/ and the installed version of AWB for pack files, with descending precedence.  

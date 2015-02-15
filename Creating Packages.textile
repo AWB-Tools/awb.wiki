@@ -1,0 +1,51 @@
+h1. Creating Repositories
+
+The procedure for creating a new repository is:
+
+# Create an empty repository on your sever, e.g., for SVN that would be something like:
+
+<pre>
+ % mkdir /home/<user>/svn
+ % svnadmin create /home/<user>/svn/<reponame>
+</pre>
+
+
+# Run the following commands:
+
+<pre>
+
+ % awb-shell create package <pkgname>
+ Creating package foo...
+ Do you want to run regression tests on this package [no]?: no
+
+ % awb-shell create repository <pkgname>
+ [1] cvs
+ [2] svn
+ Repository type: []: 2
+ Repository URL []: file:///home/<user>/svn/<reponame>
+ Repository browse URL []: https://<webserver>/websvn/listing.php?repname=<reponame>
+
+ % awb-shell checkout package <pkgname>
+  ...answer questions...
+
+</pre>
+
+A [[Pack_file|.pack]] file is also created in your ~/.asim directory, e.g.,
+
+<pre>
+    ~/.asim/repositories.d/<pkgname>.pack
+</pre>
+
+This can be made available system-wide by placing it in the global awb
+configuration directory:
+
+<pre>
+   <prefix>/etc/asim/repositories.d/<packname>.pack
+</pre>
+
+To install it as part of every awb installation, the .pack file should
+be added to the awb package in the directory:
+
+<pre>
+    etc/repositories.d/<packname>.pack
+</pre>

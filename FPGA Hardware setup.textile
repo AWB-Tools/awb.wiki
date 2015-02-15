@@ -1,0 +1,35 @@
+h1. FPGA Hardware
+
+h2. Generic FPGA hardware setup
+
+Install the FPGA control program (hasim-fpga-control)
+
+<pre>
+% cd <WORKSPACEDIR>/src/platforms/drivers/kernel/hasim
+% make
+% sudo make install
+
+(* You may see errors if you don't have a HiTech Global board *)
+</pre>
+
+h2. FPGA-specific software setup
+
+Install the required synthesis and place and route tools needed for your board
+
+<pre>
+TBD: Xilinx ISE installation instructions
+</pre>
+
+
+h2. FPGA board-specific hardware setup
+
+To run on an FPGA follow the steps for your board to set up your system to access the FPGA device:
+
+* XUPv2 Serial line connected board [[platforms:xupv2 setup|setup]]
+* HiTech Global PCI-E board [[platforms:htg setup|setup]]
+* [[AWB:XUPv5]] board
+* Nallatech ACP FSB-connected FPGA [[platform-acp:home|setup]]
+
+h2. Run an example on your FPGA board
+
+Follow the directions for the [[AWB_example_build_GUI|building/running a design]], except pick a design that uses the FPGA environment for the board you have. Typically models are named after the board they run on, so, for example, designs that run on the ACP board end in _acp.

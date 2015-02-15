@@ -1,0 +1,38 @@
+h1. Awb-resolver
+
+Usage:
+<pre>
+    awb-resolver [OPTION] [<file>]
+</pre>
+
+Switches:
+<pre>
+  -config=<param name>        print configuration parameter
+  -glob=<glob expression>     glob of union directory
+  -prefix=<file>              print prefix of file in union directory
+  -suffix=<file>              print unresolved suffix of file in union directory
+
+  -q, -quiet                  suppress printing of some messages
+
+Help options:
+  -h, -help                   show this help message
+  -usage                      display brief usage message
+
+All options (other than --quiet) are mutually exclusive.
+</pre>
+
+The default operation is to convert the file name given on the command line to an absolute path.
+
+Parameters that can be queried with the -config command:
+* workspace
+* benchmarkdir
+* builddir
+* searchpath,
+
+* compiler
+* debug
+* optimize
+* parallel
+
+* events
+

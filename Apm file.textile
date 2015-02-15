@@ -1,0 +1,56 @@
+h1. Apm file
+
+AWB [[Glossary#Model|models]] are represented in a conventional [[inifile]]-style file. Although these files can be editted by hand, this is discouraged.  Instead use the graphical [[apm-edit]] program. In any case, they have the following format.
+
+First some boilerplate global definitions:
+
+<pre>
+
+[Global]
+Name=Hello World
+Description=Hello World Demo using hybrid streams
+Type=HAsim
+File=hello_hybrid_exe
+
+SaveParameters=0
+
+Class=Asim::Model
+Version=2.1
+
+</pre>
+
+The root of the tree is contained in a section called [Model]. The important line here is the 'model=' option, which is the name of the module that implements the root of the tree. This is the name of a module as specified in the %name line of a [[.awb file]]. Typically the [[awb-type]] (as specified in the %provides line of the .awb file) will be _model_, but may be anything thus allowing the .apm file to represent a _submodel_. A section with the %name specified in the 'model=' line will be included elsewhere in the .apm file.
+
+<pre>
+[Model]
+DefaultAttributes=hybrid simulation bluespec
+model=Pure Bluespec Hybrid Model Foundation
+</pre>
+
+
+There is a section for each node of the tree with a section name specified as the %name of the module (or submodel) that has been selected at that point of the tree. The important line in that section is the 'File=' option, which specifies a [[.awb file]] that specifies the module that implements that node or a .apm file that specifies a submodel at that node.
+
+<pre>
+[Pure Bluespec Hybrid Model Foundation]
+File=modules/model/pure_bluespec_hybrid_model.awb
+Packagehint=hasim
+</pre>
+
+If a module node %requires submodules, then a section with the module's %name and '/Requires' will exist. This section contains a line with the [[awb-type]] of each %required submodule and a value with the name of the module (or submodel) that implements that awb-type.
+
+<pre>
+[Pure Bluespec Hybrid Model Foundation/Requires]
+hasim_controller=Hybrid Basic Controller
+bluespec_system=Bluespec Hello World Example
+bluespec_common=Bluespec Null Library
+fpgaenv=FPGA Environment
+</pre>
+
+If a module node has parameters with values that differ from the default value specified in the .awb file, then a section with the module's %name followed by '/Params' will exist and contain a line for each parameter and its value.
+
+<pre>
+[Pure Bluespec Hybrid Model Foundation/Params]
+SMART_SYNTH_BOUNDARY=1
+</pre>
+
+

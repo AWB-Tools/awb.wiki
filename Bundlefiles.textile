@@ -1,0 +1,40 @@
+h1. Bundlefiles
+
+A *bundle* is a collection of repositories (with optional versions) that can be checked out as a group with a single _bundlename_. Like repositories, bundles also can take an optional version. One might use a bundle as follows:
+
+<pre>
+% awb-shell checkout bundle mit-6.375/spring-2010
+</pre>
+
+Bundles are specified in *bundlefiles*. And bundlefiles live in the following directories:
+
+<pre>
+<INSTALLDIR>/etc/asim/bundles.d/
+</pre>or
+<pre>
+~/.asim/bundles.d/
+</pre>
+
+Each bundlefile has a name <bundle_name>.release or <bundle_name>.baseline and is a standard [[inifile]], where each group is a _bundle version_. The _version_ 'default' is the default _version_ and must exist in the bundlefile. In the [[awb-shell]] commands that take bundles they are specificed as:
+
+<pre>
+<bundle_name>[/<bundle_version>]
+</pre>
+
+The content of a bundlefile looks as follows:
+
+<pre>
+
+[default]
+Type=[Release|Baseline]
+Status=[Success|Failure]
+Packages=<repository_name>[/<repository_version>]...
+
+[<bundle_version>]
+Type=[Release|Baseline]
+Status=[Success|Failure]
+Packages=<repository_name>[/<repository_version>]...
+
+</pre>
+
+Note: the square brackets around default and <bundle_version> are for the inifile groups and are not meta-symbols, and the packages are a space separated list.

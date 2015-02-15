@@ -1,0 +1,3 @@
+h1. awb
+
+Awb is the GUI-based interface to manipulate objects in an awb [[Glossary#Workspace|workspace]]. It can be used to configure and build a model, and to setup and run a benchmark on a model. An example of that usage is [[awb_example_build_GUI|here]]. It also can be used to perform some [[awb_example_setup_GUI|administrative actions]].

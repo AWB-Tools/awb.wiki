@@ -1,0 +1,18 @@
+h1. AWB tutorials
+
+Tutorial on:
+
+* creating a new [[AWB tutorial on creating a model|model]]
+* creating a new [[AWB example writing a module|module]] as an alternative for an existing module
+* adding a new [[AWB tutorial on writing a submodule|submodule]] to an existing module
+* writing a module that uses[[AWB tutorial on using soft connections|soft connections]]
+* writing a module that uses [[AWB tutorial on using RRR|RRR]]
+
+
+
+More activities:
+
+# Run on hardware rather than simulation.
+# Figure out how to get inputs into the design.
+
+ 

@@ -1,0 +1,67 @@
+h1. AWB example browse GUI
+
+
+In this example, we will use the GUI-based model editor, [[apm-edit]] to browse the modules that comprise a design. 
+ 
+h2. Getting ready to browse a model
+
+As with all awb-based activities, you should be in an AWB [[Glossary#workspace|workspace]], e.g., in the directory with an [[awb.config]] file. The appropriate packages must be available in the workspace, such as was demonstrated in the [[AWB example setup command line|command line]] and [[AWB example setup GUI|GUI-based]] examples. In our example you cd to the workspace as follows:
+
+<pre>
+% cd ~/workspaces/demo
+</pre>
+
+h2. Browsing a model
+
+h3. Opening a model from the GUI
+
+Opening the modeling editor can be done from the GUI using [[awb]], so we start it.
+
+<pre>
+% awb
+</pre>
+
+Now in the model table select a model and right click on the model to edit it.
+
+!awb-browse-1-model.png!
+
+<pre>
+Select the directory Models-->leap-->demos-->hello in the left pane
+Select the .apm file hello_hybrid_exe in the right pane
+Right click on the model and select edit.
+</pre>
+
+
+h3. Opening a model from the command line
+
+One can also invoke the model editor ([[apm-edit]]) directly from the command line.
+
+<pre>
+apm-edit config/pm/leap/demos/hello/hello_hybrid_exe.apm
+</pre>
+
+h2. Browsing the modules of a model
+
+In the model editor, one can see the tree of modules that comprise a module. On configure, copies of the source files for each module are put (via symbolic link) into the build tree for the design along with any automatically created glue files that are needed. 
+
+!awb-browse-2-editor.png!
+
+
+One can also browse the source for these module, by right clicking on a module in the module tree in the model editor. Then one can select one of following actions:
+
+* Edit 
+** Open an editor with all the source files from the module, or
+** Opens the model editor for a submodel
+** This action is also invoked by double clicking on the module.
+
+* Open at containing folder
+** Open a file browser, e.g., nautilus, at the directory containing the module's source code
+
+* Shell at containing folder
+** Open a terminal, e.g., gnome-terminal, at the directory containing the module's source code
+
+
+h2. More information
+
+For further information on editing a model, see the [[apm-edit]] page.
+

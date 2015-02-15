@@ -1,0 +1,84 @@
+h1. AWB upgrade
+
+Over the years the functionality of Architect's Workbench (AWB) and Asim 
+(the simulator) have been entwined. We've decided to begin the process 
+of dis-entangling these two projects. Our new position is that AWB is a 
+generally-useful code configuration utility, and Asim is an example of 
+an application which uses it.
+
+To begin this process we've decided to separate the "asimcore" SVN 
+repository into "asimcore" and "awb". awb will be the basic 
+functionality, whereas asimcore will continue to exist for 
+performance-modeling specific code.
+
+The first change you will notice is that "asim-shell" is now called 
+"awb-shell", it being the shell equivalent of the AWB GUI.
+
+Those of you who have AWB installed will have to take some actions for 
+this upgrade to go smoothly. The first is to check out the "awb" 
+repository and install it, over-writing your current installation.
+
+If you do this now, then when we make further changes your installation 
+will continue to work. Thanks for your patience with this process and 
+please feel free to contact me with any questions.
+
+There are two ways to do proceed:
+
+Method using AWB
+----------------
+
+If your installation of AWB is still working you can use this method.
+
+# Put the attached awb.pack file into ~/.asim/repositories.d (you may 
+have to create this directory)
+# enter asim-shell
+# do "list repositories". If you see "awb" listed then you can continue to 
+use this method, otherwise use the method below.
+# do "checkout package awb" and exit asim-shell
+# cd <WORKSPACE>/src/awb
+# Do "make install ; make install-src"
+# If the upgrade has completed successfully then you should be able to 
+run "awb-shell". Functionality should be the same as the current asim-shell.
+# Upgrade your asimcore by doing "checkout package asimcore"
+
+If this method does not work for you, try the following:
+
+Method using SVN
+----------------
+
+# Do "svn checkout https://asim.csail.mit.edu/svn/awb/trunk awb-install"
+# cd awb-install
+# do "./configure --prefix=<AWB-DIRECTORY>" where <AWB-DIRECTORY> is 
+where you want awb installed.
+# do "make ; make install ; make install-src"
+# If the upgrade has completed successfully then you should be able to 
+run "awb-shell". Functionality should be the same as the current asim-shell.
+# Confirm that awb-shell works as follows:
+# awb-shell new workspace test-workspace
+# cd test-workspace
+# awb-shell checkout package asimcore
+# If this allows you to checkout asimcore then your installation is working.
+
+
+Upgrading workspaces
+--------------------
+
+You also will need to upgrade your all existing workspaces. You should 
+be able to do this by entering awb-shell in each workspace and answering 
+'yes' to the question it asks or by manually checking out awb. If awb-shell won't 
+start in the workspace, then you'll need to manually svn update the 
+asimcore directory by doing the following:
+
+<pre>
+% cd <workspace>/src/asimcore
+% svn update
+% ./configure
+% make
+</pre>
+ 
+
+In the next phase of this conversion, duplicate tools in asimcore will 
+be removed. If you have workspaces that haven't been upgraded, then a 
+manual edit of the awb.config file will be needed.
+
+
