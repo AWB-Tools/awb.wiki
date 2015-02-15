@@ -1,3 +1,71 @@
-h1. awb
+h1. AWB is the Asim Architect's Workbench
 
-Awb is the GUI-based interface to manipulate objects in an awb [[Glossary#Workspace|workspace]]. It can be used to configure and build a model, and to setup and run a benchmark on a model. An example of that usage is [[awb_example_build_GUI|here]]. It also can be used to perform some [[awb_example_setup_GUI|administrative actions]].
+AWB is tool for facilitating the modular plug-n-play style construction of software and hybrid software/hardware projects. It was originally written to create software performance models within the Asim performance modeling infrastructure. AWB's origin as part of Asim is the reason for the many references to Asim in the documentation and tools themselves. AWB has, however, been extended to be a more general tool for constructing a variety of projects where selection of alternative implementations of modules in a plug-n-play manner is advantageous. In specific, AWB now supports hybrid hardware/software designs. The first of these was the HAsim modeling infrastructure, but a variety of other more general designs are currently using AWB.
+
+
+h2. Installation instructions for AWB
+
+* General _system-level_ installation of AWB
+** Installation using [[AWB Repository Ubuntu|apt on ubuntu]]
+** Installation from [[AWB installation|source]]
+
+* The one time _user-level_ [[AWB setup]] instructions
+
+* Some getting started examples:
+** Creating a workspace from the [[AWB example setup command line|command line]] or [[AWB example setup GUI|GUI]]
+** Building and running the example from the [[AWB example build command line|command line]] or [[AWB example build GUI|GUI]]
+** Browsing the source code for the example from the [[AWB example browse command line|command line]] or [[AWB example browse GUI|GUI]]
+** Building and running on a real [[FPGA Hardware setup|FPGA]]
+** [[AWB example experiment|Running an experiment]] with multiple models and benchmarks using [[awb-run]]
+
+* [[AWB tutorials|Tutorials]] on writing AWB modules
+** Writing an [[AWB example writing a module|AWB module]]
+
+* [[Optimization hints]]
+
+h2. Terminology
+
+* [[glossary#Workspace|Workspace]]
+* [[glossary#Configure|Configure]] (a model)
+* [[glossary#Repository|Repository]]
+* [[glossary#Bundle|Bundle]]
+* [[glossary#Package|Package]]
+* [[glossary#Model|Model]]
+* [[glossary#Module|Module]]
+* [[glossary#Awb-type|Awb-type]]
+* [[glossary#Uniondir|Uniondir Search Path]]
+
+h2. Tools
+
+* [[awb-shell]] - the command line-based interface to use an AWB workspace
+* [[awb]] - the GUI-based interface to use an AWB workspace
+
+* [[apm-edit]] - the GUI-based interface to create a model
+
+* [[awb-resolver]] - command line tool to resolve file names in an AWB workspace
+
+h2. Configuration file formats
+
+* Workspace configuration: [[awb.config]]
+* Model descrption: [[.apm file]]
+* Module description: [[.awb file]]
+* Benchmark description: [[.cfg file]]
+* Multiple benchmark description: [[.cfx file]]
+
+h2. Projects using awb
+
+* [[asimcore:home|Asim]]
+* [[hasim:home|HAsim]]
+
+h2. Additional Documentation
+
+An overview of AWB is contained in the 2007 MOBS paper: document:"AWB - The Asim Architect's Workbench".
+
+h2. News
+
+* 2009/07/27 - [[software_system|Migrating]] from hasim_system to the new system module.
+* 2009/07/03 - [[AWB upgrade]] after split of AWB and Asimcore
+
+h2. Releases
+
+See [[Releases]] pages.
