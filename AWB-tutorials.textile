@@ -5,7 +5,7 @@ Tutorial on:
 * creating a new [[model|AWB tutorial on creating a model]]
 * creating a new [[module|AWB example writing a module]] as an alternative for an existing module
 * adding a new [[submodule|AWB tutorial on writing a submodule]] to an existing module
-* writing a module that uses[[soft connections|AWB tutorial on using soft connections]]
+* writing a module that uses [[soft connections|AWB tutorial on using soft connections]]
 * writing a module that uses [[RRR|AWB tutorial on using RRR]]
 
 
