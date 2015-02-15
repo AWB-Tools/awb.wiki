@@ -55,7 +55,7 @@ h2. Configuration file formats
 h2. Projects using awb
 
 * [[Asim|asimcore:home]]
-* [[HAsim|hasim:home]]
+* [[HAsim|https://github.com/HAsim-Modeling]]
 
 h2. Additional Documentation
 
