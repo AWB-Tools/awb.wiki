@@ -6,34 +6,34 @@ AWB is tool for facilitating the modular plug-n-play style construction of softw
 h2. Installation instructions for AWB
 
 * General _system-level_ installation of AWB
-** Installation using [[AWB Repository Ubuntu|apt on ubuntu]]
-** Installation from [[AWB installation|source]]
+** Installation using [[apt on ubuntu|AWB Repository Ubuntu]]
+** Installation from [[source|AWB installation]]
 
 * The one time _user-level_ [[AWB setup]] instructions
 
 * Some getting started examples:
-** Creating a workspace from the [[AWB example setup command line|command line]] or [[AWB example setup GUI|GUI]]
-** Building and running the example from the [[AWB example build command line|command line]] or [[AWB example build GUI|GUI]]
-** Browsing the source code for the example from the [[AWB example browse command line|command line]] or [[AWB example browse GUI|GUI]]
-** Building and running on a real [[FPGA Hardware setup|FPGA]]
-** [[AWB example experiment|Running an experiment]] with multiple models and benchmarks using [[awb-run]]
+** Creating a workspace from the [[command line|AWB example setup command line]] or [[GUI|AWB example setup GUI]]
+** Building and running the example from the [[command line|AWB example build command line]] or [[GUI|AWB example build GUI]]
+** Browsing the source code for the example from the [[command line|AWB example browse command line]] or [[GUI|AWB example browse GUI]]
+** Building and running on a real [[FPGA|FPGA Hardware setup]]
+** [[Running an experiment|AWB example experiment]] with multiple models and benchmarks using [[awb-run]]
 
-* [[AWB tutorials|Tutorials]] on writing AWB modules
-** Writing an [[AWB example writing a module|AWB module]]
+* [[Tutorials|AWB tutorials]] on writing AWB modules
+** Writing an [[AWB module|AWB example writing a module]]
 
 * [[Optimization hints]]
 
 h2. Terminology
 
-* [[glossary#Workspace|Workspace]]
-* [[glossary#Configure|Configure]] (a model)
-* [[glossary#Repository|Repository]]
-* [[glossary#Bundle|Bundle]]
-* [[glossary#Package|Package]]
-* [[glossary#Model|Model]]
-* [[glossary#Module|Module]]
-* [[glossary#Awb-type|Awb-type]]
-* [[glossary#Uniondir|Uniondir Search Path]]
+* [[Workspace|glossary#Workspace]]
+* [[Configure|glossary#Configure]] (a model)
+* [[Repository|glossary#Repository]]
+* [[Bundle|glossary#Bundle]]
+* [[Package|glossary#Package]]
+* [[Model|glossary#Model]]
+* [[Module|glossary#Module]]
+* [[Awb-type|glossary#Awb-type]]
+* [[Uniondir Search Path|glossary#Uniondir]]
 
 h2. Tools
 
@@ -54,8 +54,8 @@ h2. Configuration file formats
 
 h2. Projects using awb
 
-* [[asimcore:home|Asim]]
-* [[hasim:home|HAsim]]
+* [[Asim|asimcore:home]]
+* [[HAsim|hasim:home]]
 
 h2. Additional Documentation
 
@@ -63,7 +63,7 @@ An overview of AWB is contained in the 2007 MOBS paper: document:"AWB - The Asim
 
 h2. News
 
-* 2009/07/27 - [[software_system|Migrating]] from hasim_system to the new system module.
+* 2009/07/27 - [[Migrating|software_system]] from hasim_system to the new system module.
 * 2009/07/03 - [[AWB upgrade]] after split of AWB and Asimcore
 
 h2. Releases
