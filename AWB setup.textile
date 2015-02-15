@@ -56,7 +56,7 @@ export IVERILOGDIR=<SITE-SPECIFIC-LOCATION>
 
 h2. FPGA synthesis setup
 
-Instructions for setting up Xilinx tools in Ubuntu can be found [[here|mit-6.375:Setting_up_EDK_101]].
+Instructions for setting up Xilinx tools in Ubuntu can be found [[here|https://github.com/LEAP-Courses/mit-6.375/wiki/Setting-up-EDK-101]].
 
 h2. Next steps
 

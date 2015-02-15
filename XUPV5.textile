@@ -4,7 +4,7 @@ The XUPV5 is a cheap commodity FPGA platform provided by Xilinx.  It is generall
 
 h2. Post-11.09
 
-The XUPV5 driver is now available in apt (following the instructions [[here|AWB:AWB_Repository_Ubuntu]]): 
+The XUPV5 driver is now available in apt (following the instructions [[here|https://github.com/AWB-Tools/awb/wiki//AWB-Repository-Ubuntu]]): 
 
 <pre>
 sudo apt get install leap-platforms-xupv5

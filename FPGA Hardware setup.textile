@@ -25,10 +25,10 @@ h2. FPGA board-specific hardware setup
 
 To run on an FPGA follow the steps for your board to set up your system to access the FPGA device:
 
-* XUPv2 Serial line connected board [[setup|platforms:xupv2 setup]]
-* HiTech Global PCI-E board [[setup|platforms:htg setup]]
+* XUPv2 Serial line connected board [[setup|https://github.com/LEAP-Core/leap-platforms/wiki/xupv2-setup]]
+* HiTech Global PCI-E board [[setup|https://github.com/LEAP-Core/leap-platforms/wiki/htg-setup]]
 * [[AWB:XUPv5]] board
-* Nallatech ACP FSB-connected FPGA [[setup|platform-acp:home]]
+* Nallatech ACP FSB-connected FPGA [[setup|https://github.com/LEAP-Core/leap-platforms-acp/wiki/home]]
 
 h2. Run an example on your FPGA board
 
