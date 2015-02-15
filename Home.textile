@@ -46,11 +46,11 @@ h2. Tools
 
 h2. Configuration file formats
 
-* Workspace configuration: [[awb.config]]
-* Model descrption: [[.apm file]]
-* Module description: [[.awb file]]
-* Benchmark description: [[.cfg file]]
-* Multiple benchmark description: [[.cfx file]]
+* Workspace configuration: [[awb.config |awb config]]
+* Model descrption: [[.apm file|apm_file]]
+* Module description: [[.awb file|awb file]]
+* Benchmark description: [[.cfg file|cfg file]]
+* Multiple benchmark description: [[.cfx file|cfx file]]
 
 h2. Projects using awb
 
