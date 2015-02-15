@@ -1,6 +1,6 @@
 h1. AWB workspace setup using GUI-based tools
 
-All manipulations of a project using the awb tools are done in the context of a [[Glossary#Workspace|workspace]]. The GUI tool for manipulating an awb worksapce is [[awb]]. 
+All manipulations of a project using the awb tools are done in the context of a [[workspace|Glossary#Workspace]]. The GUI tool for manipulating an awb worksapce is [[awb]]. 
 
 h2. Setting up a workspace
 
@@ -54,7 +54,7 @@ svn: '/dev/null' already exists and is not a directory
 </pre>
 
 
-Given your newly populated workspace, you can now go through the sequence to build and run a design either using the [[awb example command line|command line]] or [[awb example GUI|GUI]].
+Given your newly populated workspace, you can now go through the sequence to build and run a design either using the [[command line|awb example command line]] or [[GUI|awb example GUI]].
 
 
 h2. Using and updating a workspace
@@ -71,6 +71,6 @@ Occasionally, you should use the [[awb]] command and return this *Admin* dialog 
 
 h2. Next steps
 
-You can now look at the examples of how to build and run a design using the [[AWB example build command line|command line]] or [[AWB example build GUI|GUI]].
+You can now look at the examples of how to build and run a design using the [[command line|AWB example build command line]] or [[GUI|AWB example build GUI]].
 
-Note: You can also do this initial workspace setup using the [[awb example|command line]].
+Note: You can also do this initial workspace setup using the [[command line|awb example]].

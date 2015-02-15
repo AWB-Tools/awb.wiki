@@ -5,7 +5,7 @@ In this example, we will use the GUI-based model editor, [[apm-edit]] to browse 
  
 h2. Getting ready to browse a model
 
-As with all awb-based activities, you should be in an AWB [[Glossary#workspace|workspace]], e.g., in the directory with an [[awb.config]] file. The appropriate packages must be available in the workspace, such as was demonstrated in the [[AWB example setup command line|command line]] and [[AWB example setup GUI|GUI-based]] examples. In our example you cd to the workspace as follows:
+As with all awb-based activities, you should be in an AWB [[workspace|Glossary#workspace]], e.g., in the directory with an [[command line|awb.config]] file. The appropriate packages must be available in the workspace, such as was demonstrated in the [[AWB example setup command line]] and [[GUI-based|AWB example setup GUI]] examples. In our example you cd to the workspace as follows:
 
 <pre>
 % cd ~/workspaces/demo

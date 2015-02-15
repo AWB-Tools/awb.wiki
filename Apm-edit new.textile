@@ -9,7 +9,7 @@ After creating a new model the model properties dialog will pop up and one can f
 * Select a type (use HAsim for hybrid models)
 * For documentation purposes, type in a description of the model
 * Optionally type in a space separated list of [[module attributes]] (used for determining default modules)
-* Click 'Autoselect' to allow autoselection of modules based on the [[module attributes#default|module matching algorithm]].
+* Click 'Autoselect' to allow autoselection of modules based on the [[module matching algorithm|module attributes#default]].
 * Optionally select a default benchmark and benchmark run options.
 
 !apm-edit-new-2-properties.png!
@@ -22,4 +22,4 @@ As each module is selected new empty nodes will appear for unselected child modu
 
 !apm-edit-new-5-submodules.png!
 
-Finally, save the model using 'File->Save' menu. To be visible in [[awb]], models should be saved in the current  config/pm tree of some [[Glossary#package|package]] in the current [[Glossary#workspace|workspace]].
+Finally, save the model using 'File->Save' menu. To be visible in [[package|awb]], models should be saved in the current  config/pm tree of some [[Glossary#package]] in the current [[workspace|Glossary#workspace]].

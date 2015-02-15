@@ -56,8 +56,8 @@ export IVERILOGDIR=<SITE-SPECIFIC-LOCATION>
 
 h2. FPGA synthesis setup
 
-Instructions for setting up Xilinx tools in Ubuntu can be found [[mit-6.375:Setting_up_EDK_101|here]].
+Instructions for setting up Xilinx tools in Ubuntu can be found [[here|mit-6.375:Setting_up_EDK_101]].
 
 h2. Next steps
 
-Next check out the AWB example starting with [[AWB example|workspace setup]]
+Next check out the AWB example starting with [[workspace setup|AWB example]]

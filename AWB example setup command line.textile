@@ -1,6 +1,6 @@
 h1. AWB example
 
-All manipulations of a project using the awb tools are done in the context of a [[Glossary#Workspace|workspace]]. The command line tool for manipulating an awb worksapce is [[awb-shell]]. 
+All manipulations of a project using the awb tools are done in the context of a [[workspace|Glossary#Workspace]]. The command line tool for manipulating an awb worksapce is [[awb-shell]]. 
 
 h2. Creating and using a workspace
 
@@ -31,7 +31,7 @@ You may also see an error message complaining that it cannot locate the file lib
 
 h2. Checking out packages
 
-One of the useful features of awb is the ability to combine source modules from various source code repositories. The source trees checked out are called [[Glossary#Package|packages]] in awb's terminology.  So, now we will use interactive mode to check out some packages.
+One of the useful features of awb is the ability to combine source modules from various source code repositories. The source trees checked out are called [[packages|Glossary#Package]] in awb's terminology.  So, now we will use interactive mode to check out some packages.
 
 <pre>
 
@@ -54,8 +54,8 @@ Occasionally, you should update all your packages to reflect checked in changes 
 % awb-shell update package all
 </pre>
 
-All of these actions can be performed with [[awb]] the GUI version of awb-shell. See how [[awb example setup GUI|here]] 
+All of these actions can be performed with [[here|awb]] the GUI version of awb-shell. See how [[awb example setup GUI]] 
 
 h2. Next steps
 
-You can now look at the examples of how to build and run a design using the [[AWB example build command line|command line]] or [[AWB example build GUI|GUI]].
+You can now look at the examples of how to build and run a design using the [[command line|AWB example build command line]] or [[GUI|AWB example build GUI]].

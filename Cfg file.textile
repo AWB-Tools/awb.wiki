@@ -56,7 +56,7 @@ null
 
 Note that because .cfg files are parsed not only by a Tcl interpreter, but by other tools as well, there should be no blank lines or comments before the closing curly brace of the BmAdd call. Comments beginning with a hash mark may be added at the end of the file.
 
-The most important line is number 6, which specifies, in [[Glossary#Uniondir|uniondir]] form, a setup script used to set up the run directory for the benchmark. The commands on this line are passed to the shell for execution, after:
+The most important line is number 6, which specifies, in [[uniondir|Glossary#Uniondir]] form, a setup script used to set up the run directory for the benchmark. The commands on this line are passed to the shell for execution, after:
 
 
 * Appending the directory of the setup script (the first item on the line), as the first of two additional arguments;

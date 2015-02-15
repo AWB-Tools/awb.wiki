@@ -1,10 +1,10 @@
 h1. AWB example browse command line
 
-In this example, we will use the use ordinary shell commands to browse the build tree for the example created using either the [[AWB example build command line|command line]] or [[AWB example build GUI|GUI]].
+In this example, we will use the use ordinary shell commands to browse the build tree for the example created using either the [[command line|AWB example build command line]] or [[GUI|AWB example build GUI]].
 
 h2. Get into the appropriate workspace
 
-As always, you need to get into the appropriate AWB [[Glossary#workspace|workspace]], e.g., in the directory with an [[awb.config]] file. The appropriate design must have been configured in this workspace, such as was demonstrated in the [[AWB example build command line|command line]] and [[AWB example build GUI|GUI-based]] examples. In our example you cd to the workspace as follows:
+As always, you need to get into the appropriate AWB [[workspace|Glossary#workspace]], e.g., in the directory with an [[command line|awb.config]] file. The appropriate design must have been configured in this workspace, such as was demonstrated in the [[AWB example build command line]] and [[GUI-based|AWB example build GUI]] examples. In our example you cd to the workspace as follows:
 
 <pre>
 % cd ~/workspaces/demo
@@ -12,7 +12,7 @@ As always, you need to get into the appropriate AWB [[Glossary#workspace|workspa
 
 h2. Browsing the build tree
 
-As described in the AWB [[Glossary#workspace|workspace]] description the build/ directory contains the standard build a tree tree for each design that has been configured for build. In that build tree one can find the scons scripts needed to do the build and all the source files, which are links into the source module pools found in the checked out in the src/ directory or globally installed modules from <INSTALL-PREFIX>/share/asim/*/HEAD, e.g., /usr/share/asim/leap/HEAD.
+As described in the AWB [[workspace|Glossary#workspace]] description the build/ directory contains the standard build a tree tree for each design that has been configured for build. In that build tree one can find the scons scripts needed to do the build and all the source files, which are links into the source module pools found in the checked out in the src/ directory or globally installed modules from <INSTALL-PREFIX>/share/asim/*/HEAD, e.g., /usr/share/asim/leap/HEAD.
 
 To cd to this build area you can type the following:
 
@@ -23,4 +23,4 @@ To cd to this build area you can type the following:
  
 Descriptions of the sub-directories here are TBD.
 
-Examining the source files for the modules that comprise a design can be done by browsing this directory tree. Browsing the source files that comprise a specific module of the design is most conveniently down using the [[AWB example browse GUI|GUI]].
+Examining the source files for the modules that comprise a design can be done by browsing this directory tree. Browsing the source files that comprise a specific module of the design is most conveniently down using the [[GUI|AWB example browse GUI]].

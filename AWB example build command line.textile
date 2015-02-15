@@ -1,11 +1,11 @@
 h1. AWB example command line
 
-In this example, we will use the [[awb-shell]] command line shell to build and run a single model in Bluesim simulation mode. After you are successful at running in simulation, you can do the appropriate [[FPGA_hardware setup|hardware setup]] and redo these instructions for a model that runs directly on an FPGA.
+In this example, we will use the [[hardware setup|awb-shell]] command line shell to build and run a single model in Bluesim simulation mode. After you are successful at running in simulation, you can do the appropriate [[FPGA_hardware setup]] and redo these instructions for a model that runs directly on an FPGA.
  
 
 h2. Getting ready to build and run a model
 
-To build a model you should be in an AWB [[Glossary#workspace|workspace]], e.g., in the directory with an [[awb.config]] file. The appropriate packages must be available in the workspace, such as was demonstrated in the [[AWB example setup command line|command line]] and [[AWB example setup GUI|GUI-based]] examples. In our example you cd to the workspace as follows:
+To build a model you should be in an AWB [[workspace|Glossary#workspace]], e.g., in the directory with an [[command line|awb.config]] file. The appropriate packages must be available in the workspace, such as was demonstrated in the [[AWB example setup command line]] and [[GUI-based|AWB example setup GUI]] examples. In our example you cd to the workspace as follows:
 
 <pre>
 % cd ~/workspaces/demo
@@ -16,8 +16,8 @@ h2. Building and running a model with individual commands
 There are 4 steps to building and running a model
 
 * Configuring the design
-** argument is an [[.apm file]], specified as an actual file path or [[Glossary#uniondir|uniondir]] path
-** action is [[glossary#Configure|configure]] the design by collecting the source files for all the modules needed into a [[Glossary#Workspace|build tree]]
+** argument is an [[uniondir|.apm file]], specified as an actual file path or [[Glossary#uniondir]] path
+** action is [[configure|glossary#Configure]] the design by collecting the source files for all the modules needed into a [[build tree|Glossary#Workspace]]
 
 <pre>
 % awb-shell -- configure model config/pm/leap/demos/hello/hello_hybrid_exe.apm
@@ -33,7 +33,7 @@ There are 4 steps to building and running a model
 
 * Setup of the benchmark
 ** Arguments are a benchmark configuration file and an .apm file
-** Action is to collect the executable and files need for the run into a [[Glossary#Workspace|benchmark directory]]
+** Action is to collect the executable and files need for the run into a [[benchmark directory|Glossary#Workspace]]
 
 <pre>
 % awb-shell -- setup benchmark config/bm/leap/demos.cfx/benchmarks/null.cfg --model config/pm/leap/demos/hello/hello_hybrid_exe.apm
@@ -49,7 +49,7 @@ There are 4 steps to building and running a model
 
 h2. Building and running a model interactively
 
-Awb-shell also has an interactive mode, which allows you to perform the same 4 steps needed to build and run a model. Running in such an interactive session can be convenient since some default values like the name of the .apm file and benchmark configuration file are remembered across steps. Interactive mode also support TAB completion on command names and many file names (TAB completion will not currently work inside [[.cfx file|.cfx]] trees).
+Awb-shell also has an interactive mode, which allows you to perform the same 4 steps needed to build and run a model. Running in such an interactive session can be convenient since some default values like the name of the .apm file and benchmark configuration file are remembered across steps. Interactive mode also support TAB completion on command names and many file names (TAB completion will not currently work inside [[.cfx|.cfx file]] trees).
  
 <pre>
 
@@ -66,8 +66,8 @@ awb> quit
 
 </pre>
 
-See more tips and trips for using awb-shell [[awb-shell tips and tricks|here]].
+See more tips and trips for using awb-shell [[here|awb-shell tips and tricks]].
 
-Or check out how to build and run the example using the [[AWB example build GUI|GUI]].
+Or check out how to build and run the example using the [[GUI|AWB example build GUI]].
 
-Or you might want to browse the source code for the example from the [[AWB example browse command line|command line]] or [[AWB example browse GUI|GUI]].
+Or you might want to browse the source code for the example from the [[command line|AWB example browse command line]] or [[GUI|AWB example browse GUI]].

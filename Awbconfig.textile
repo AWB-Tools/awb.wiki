@@ -2,9 +2,9 @@ h1. Awb.config
 
 *Awb.confg* is the configuration file for a workspace. 
 
-Awb.config is in the conventional [[inifile|INIFILE]] format. Variable substitution is supported in values in the form $(<VARIABLE>) with any variable defined in the [Vars] section. 
+Awb.config is in the conventional [[INIFILE|inifile]] format. Variable substitution is supported in values in the form $(<VARIABLE>) with any variable defined in the [Vars] section. 
 
-The most significant option in this file is the SEARCHPATH in the [PATH] section which specifies a colon (:) separated list of root directories for [[glossary#Package|packages]] that are being used as part of the [[glossary#"Uniondir Searchpath"|uniondir]] for the workspace. Paths in the SEARCHPATH my be absolute or relative to the root of the workspace.
+The most significant option in this file is the SEARCHPATH in the [PATH] section which specifies a colon (:) separated list of root directories for [[packages|glossary#Package]] that are being used as part of the [[uniondir|glossary#"Uniondir Searchpath"]] for the workspace. Paths in the SEARCHPATH my be absolute or relative to the root of the workspace.
 
 <pre>
 #

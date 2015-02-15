@@ -113,9 +113,9 @@ h2. Model
 
 An AWB *model* is a hierarchical representation of a design, where each node of the hierarchy is a *module*, which might have other child nodes. Within a workspace there can be many models that are each constructed plug-n-play style out of the pool of modules available in all the packages in a workspace. 
 
-Models are represented in an [[apm_file|.apm file]], which are typically found under the config/pm directory of a workspace and can be edited with the [[apm-edit]] program.
+Models are represented in an [[.apm file|apm_file]], which are typically found under the config/pm directory of a workspace and can be edited with the [[apm-edit]] program.
 
-In the AWB editor GUI, models are marked with an icon which looks like a double cog !double_cog.png! whose color can be interpreted using this [[apm-edit#Cog_color_legend|chart]].
+In the AWB editor GUI, models are marked with an icon which looks like a double cog !double_cog.png! whose color can be interpreted using this [[chart|apm-edit#Cog_color_legend]].
 
 Note: the terminology *model* dates from when these tools were designed specifically for doing performance modeling. We later realized that AWB is capable of representing general programs or hardware designs in which plug-n-play replacement of modules is useful, so this might better be referred to as an *application* or *design*.
 
@@ -123,9 +123,9 @@ h2. Module
 
 A *module* is the individual node of a *model*. Each module has an awb-type and the modules within a model can be replaced plug-n-play style by any alternative module of the same awb-type.
 
-Each module is specified in an [[awb_file|.awb file]] which specifies the awb-type of the module, the types of the children modules that it 'requires' and the source files that implement the module.
+Each module is specified in an [[.awb file|awb_file]] which specifies the awb-type of the module, the types of the children modules that it 'requires' and the source files that implement the module.
 
-In the AWB editor GUI, modules are marked with an icon which looks like a single cog !cog.png! whose color can be interpreted using this [[apm-edit#Cog_color_legend|chart]]
+In the AWB editor GUI, modules are marked with an icon which looks like a single cog !cog.png! whose color can be interpreted using this [[chart|apm-edit#Cog_color_legend]]
 
 h2. Awb-type
 

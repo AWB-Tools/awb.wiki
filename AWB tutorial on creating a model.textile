@@ -2,7 +2,7 @@ h1. AWB tutorial on creating a model
 
 The best way to write a new model is probably by starting with an existing design and modifying it. Note, one doesn’t usually start from scratch on a design since you’ll want to use the existing infrastructure for the devices and host-to-fpga communication.
 
-Initially we'll assume you don’t care about the design being in a repository so we will put our files in the private [[Glossary#package|package]], which is automatically created when one [[AWB_example_setup_command_line|creates a workspace]]. This package exists at:
+Initially we'll assume you don’t care about the design being in a repository so we will put our files in the private [[package|Glossary#package]], which is automatically created when one [[creates a workspace|AWB_example_setup_command_line]]. This package exists at:
 
 <pre>
 <workspace>/src/private
@@ -30,7 +30,7 @@ Now we can create a new design from an existing model:
 * Save the model
 ** Now use the File->SaveAs menu operation to Save the model in config/pm/private
 
-If the module you want to use exists follow the next steps. Otherwise, create the module (such as with this [[AWB_example_writing_a_module|tutorial]]) and return here...
+If the module you want to use exists follow the next steps. Otherwise, create the module (such as with this [[tutorial|AWB_example_writing_a_module]]) and return here...
 
 * Now you can replace the module you deleted with a replacement module.
 ** Click on the module you deleted (or want to replace)

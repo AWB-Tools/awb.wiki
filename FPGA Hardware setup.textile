@@ -25,11 +25,11 @@ h2. FPGA board-specific hardware setup
 
 To run on an FPGA follow the steps for your board to set up your system to access the FPGA device:
 
-* XUPv2 Serial line connected board [[platforms:xupv2 setup|setup]]
-* HiTech Global PCI-E board [[platforms:htg setup|setup]]
+* XUPv2 Serial line connected board [[setup|platforms:xupv2 setup]]
+* HiTech Global PCI-E board [[setup|platforms:htg setup]]
 * [[AWB:XUPv5]] board
-* Nallatech ACP FSB-connected FPGA [[platform-acp:home|setup]]
+* Nallatech ACP FSB-connected FPGA [[setup|platform-acp:home]]
 
 h2. Run an example on your FPGA board
 
-Follow the directions for the [[AWB_example_build_GUI|building/running a design]], except pick a design that uses the FPGA environment for the board you have. Typically models are named after the board they run on, so, for example, designs that run on the ACP board end in _acp.
+Follow the directions for the [[building/running a design|AWB_example_build_GUI]], except pick a design that uses the FPGA environment for the board you have. Typically models are named after the board they run on, so, for example, designs that run on the ACP board end in _acp.

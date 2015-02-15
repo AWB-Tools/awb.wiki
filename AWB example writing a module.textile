@@ -1,6 +1,6 @@
 h1. AWB example writing a module
 
-Initially we'll assume you don’t care about the design being in a repository so we will put our files in the private [[Glossary#package|package]], which is automatically created when one [[AWB_example_setup_command_line|creates a workspace]]. This package exists at:
+Initially we'll assume you don’t care about the design being in a repository so we will put our files in the private [[package|Glossary#package]], which is automatically created when one [[creates a workspace|AWB_example_setup_command_line]]. This package exists at:
 
 <pre>
 <workspace>/src/private
@@ -27,7 +27,7 @@ For this example we'll assume you don’t want to use soft connections. Thus, we
 ** Leave the interface alone
 ** Do anything you want inside the module
 
-Now create a new model using the module by following this [[AWB_tutorial_on_creating_a_model|tutorial]]
+Now create a new model using the module by following this [[tutorial|AWB_tutorial_on_creating_a_model]]
 
 
 

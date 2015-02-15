@@ -55,4 +55,4 @@ h2. Packages required for m5 (used by HAsim Alpha simulations)
 # apt-get install swig flex bison
 </pre>
 
-Continue with the [[awb_installation|system-wide installation]].
+Continue with the [[system-wide installation|awb_installation]].

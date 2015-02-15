@@ -1,6 +1,6 @@
 h1. Apm file
 
-AWB [[Glossary#Model|models]] are represented in a conventional [[inifile]]-style file. Although these files can be editted by hand, this is discouraged.  Instead use the graphical [[apm-edit]] program. In any case, they have the following format.
+AWB [[models|Glossary#Model]] are represented in a conventional [[inifile]]-style file. Although these files can be editted by hand, this is discouraged.  Instead use the graphical [[apm-edit]] program. In any case, they have the following format.
 
 First some boilerplate global definitions:
 

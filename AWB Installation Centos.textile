@@ -230,4 +230,4 @@ h2. Required packages for m5
 # yum install swig
 </pre>
 
-Continue with the [[awb_installation|system-wide installation]].
+Continue with the [[system-wide installation|awb_installation]].

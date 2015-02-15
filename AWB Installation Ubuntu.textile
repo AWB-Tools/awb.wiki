@@ -1,6 +1,6 @@
 h1. AWB Installation Ubuntu
  
-These instructions cover Ubuntu 14.4 (Trusty).  Instructions for older versions of Ubuntu can be found [[AWB_Installation_Ubuntu_Pangolin|here.]]  
+These instructions cover Ubuntu 14.4 (Trusty).  Instructions for older versions of Ubuntu can be found [[here.|AWB_Installation_Ubuntu_Pangolin]]  
 
 h2. Build requirements for awb/asimcore
 
@@ -64,4 +64,4 @@ h2. Packages required for m5 (used by HAsim Alpha simulations)
 # apt-get install swig flex bison
 </pre>
 
-Continue with the [[awb_installation|system-wide installation]].
+Continue with the [[system-wide installation|awb_installation]].

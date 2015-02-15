@@ -1,6 +1,6 @@
 h1. AWB Installation
 
-Following are the instructions for installing AWB and friends from source. If you are running Ubuntu, then you can try the [[AWB Repository Ubuntu|Asim/Awb apt repository instructions]].
+Following are the instructions for installing AWB and friends from source. If you are running Ubuntu, then you can try the [[Asim/Awb apt repository instructions|AWB Repository Ubuntu]].
 
 Note: these are preliminary instructions and need to be improved!
 
@@ -8,8 +8,8 @@ h2. Installation environment
 
 A variety of tools and libraries are needed to install awb. Here are the instructions on how to install them on a few different distributions:
 
-* [[AWB Installation Ubuntu|Ubuntu]]
-* [[AWB Installation Centos|Centos]]
+* [[Ubuntu|AWB Installation Ubuntu]]
+* [[Centos|AWB Installation Centos]]
 
 
 h2. Awb and Asimcore installation

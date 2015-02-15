@@ -30,7 +30,7 @@ The procedure for creating a new repository is:
 
 </pre>
 
-A [[Pack_file|.pack]] file is also created in your ~/.asim directory, e.g.,
+A [[.pack|Pack_file]] file is also created in your ~/.asim directory, e.g.,
 
 <pre>
     ~/.asim/repositories.d/<pkgname>.pack
