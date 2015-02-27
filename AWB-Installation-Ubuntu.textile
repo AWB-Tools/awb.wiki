@@ -24,7 +24,7 @@ h2. Build requirements for LEAP/FPGA-based designs
 The following are needed for LEAP builds:
 
 <pre>
-% sudo apt-get install python-pygraph expect-dev
+% sudo apt-get install python-pygraph python-ply python-glpk expect-dev
 </pre>
 
 Optionally you might find the following packages useful for debugging:
