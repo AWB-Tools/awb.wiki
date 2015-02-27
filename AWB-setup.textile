@@ -60,4 +60,4 @@ Instructions for setting up Xilinx tools in Ubuntu can be found [[here|https://g
 
 h2. Next steps
 
-Next check out the AWB example starting with [[workspace setup|AWB example]]
+Next check out the AWB example starting with [[workspace setup|AWB example setup command line]]
