@@ -38,7 +38,7 @@ One of the useful features of awb is the ability to combine source modules from 
 // Checkout some packages (in interactive mode)
 
 % awb-shell 
-awb> use package asimcore
+awb> clone package asimcore
 awb> clone package leap
 awb> clone package leap-platforms
 awb> clone package leap-multifpga
